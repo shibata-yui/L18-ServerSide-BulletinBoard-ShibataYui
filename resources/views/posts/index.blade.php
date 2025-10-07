@@ -53,6 +53,7 @@
                             @endif
                         </small>
 
+                        @auth
                         @if(auth()->user()->name === $post->user_name)
                         <div class="post-actions">
                             <!-- 編集リンク -->
@@ -66,6 +67,7 @@
                             </form>
                         </div>
                         @endif
+                        @endauth
                     </div>
                 </div>
             @endforeach

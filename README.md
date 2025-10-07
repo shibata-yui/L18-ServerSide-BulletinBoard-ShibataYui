@@ -25,7 +25,10 @@ Lesson18の課題ですが、プロジェクト名が「New-L17Project」とな�
 - `vendor/` と `node_modules/` は除外済みです。`composer install` と `npm install` で再構築可能です。
 
 
-
+## 更新履歴
+- 2025/10/08 ルーティングと認証機能の修正と、未ログイン時のアクセス制限の追加をしました。
+- また、フィードバックに基づきRegisteredUserControllerのリダイレクトを修正しました。
+- index.blade.phpの認証条件を調整しました。
 
 
 

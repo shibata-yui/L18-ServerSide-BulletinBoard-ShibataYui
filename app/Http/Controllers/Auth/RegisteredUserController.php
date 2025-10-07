@@ -78,8 +78,9 @@ class RegisteredUserController extends Controller
 
         event(new Registered($user));
 
-        Auth::login($user);
+        // 新規登録後は自動ログインせず、ログイン画面へリダイレクト。
+        // Auth::login($user);
 
-        return redirect(route('posts.index', absolute: false));
+        return redirect()->route('login')->with('success', '登録が完了しました。ログインしてください。');
     }
 }
